@@ -2,6 +2,14 @@
   <img src="assets/banner.svg" alt="Awesome Enterprise Backup & Recovery Banner" width="100%"/>
 </p>
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Backup-Recovery/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Backup-Recovery?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Backup-Recovery/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 # 🛡️ Awesome Enterprise Backup & Recovery
 
 > **Curated list of top Enterprise Backup, Disaster Recovery (DR), Ransomware Resilience, and Cloud Data Protection solutions** — comparing leading **SaaS / Hosted Platforms** and **Open-Source** alternatives.
@@ -60,3 +68,20 @@ Whether you are architecting hybrid-cloud data protection, Kubernetes disaster r
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to open a Pull Request to add new enterprise backup & recovery tools, update pricing/valuation metrics, or improve documentation.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Backup-Recovery&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Backup-Recovery&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Backup & Recovery**! If you found this list helpful, please consider:
+
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team and network
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and open-source work!
